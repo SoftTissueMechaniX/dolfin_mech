@@ -3,7 +3,7 @@
 
 
 
-# dolfin_mech
+# dolfin_mech (restructured)
 
 `dolfin_mech` is a powerful Python library built on [FEniCS](https://fenicsproject.org) designed for **Computational Mechanics**. It provides a modular high-level interface to solve complex problems in nonlinear elasticity, poromechanics, and multi-scale homogenization.
 
