@@ -10,8 +10,8 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.8010870.svg?style=flat-square)](https://doi.org/10.5281/zenodo.8010870)
 [![PyPi Version](https://img.shields.io/pypi/v/dolfin-mech.svg?style=flat-square)](https://pypi.org/project/dolfin-mech)
 [![PyPI Downloads](https://static.pepy.tech/badge/dolfin-mech)](https://pepy.tech/projects/dolfin-mech)
-[![Docs](https://img.shields.io/badge/docs-orange)](https://mgenet.github.io/dolfin_mech)
-[![Docs_restructure_lavigne](https://img.shields.io/badge/docs_restructure-orange)](https://th0maslavigne.github.io/dolfin_mech_devel_lavigne) 
+[![Docs](https://img.shields.io/badge/docs-orange)](https://softtissuemechanix.github.io/dolfin_mech)
+
 
 ---
 
