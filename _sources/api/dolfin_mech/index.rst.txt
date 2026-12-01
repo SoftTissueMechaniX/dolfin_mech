@@ -1,0 +1,16 @@
+Core Package
+============
+
+.. contents::
+   :local:
+
+.. toctree::
+   :maxdepth: 3
+   :titlesonly:
+
+   Core <core/index>
+   Kinematics <kinematics/index>
+   Materials <materials/index>
+   Operators <operators/index>
+   Problems <problems/index>
+   Runs <runs/index>

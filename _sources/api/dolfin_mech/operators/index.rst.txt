@@ -1,0 +1,23 @@
+Operators
+=========
+
+.. contents::
+   :local:
+
+.. toctree::
+   :maxdepth: 3
+   :titlesonly:
+
+   Constraint Macroscopicstresscomponent <constraint_macroscopicstresscomponent/index>
+   Hyperelasticity <hyperelasticity/index>
+   Hyperhydrostaticpressure <hyperhydrostaticpressure/index>
+   Hyperincompressibility <hyperincompressibility/index>
+   Inertia <inertia/index>
+   Linearizedelasticity <linearizedelasticity/index>
+   Linearizedhydrostaticpressure <linearizedhydrostaticpressure/index>
+   Linearizedincompressibility <linearizedincompressibility/index>
+   Loading <loading/index>
+   Microporo <microporo/index>
+   Operator <operator/index>
+   Penalty <penalty/index>
+   Poro <poro/index>
